@@ -21,7 +21,7 @@
 
 *~3,000 lines · 35 files · 7 dependencies · 0 Docker containers*
 
-[Framework Comparison →](https://linnoff88-dev.github.io/arckhe-antidotex/antidote/)
+[Framework Comparison →](https://linnoff88-dev.github.io/arckhe-antidotex/)
 
 </div>
 
@@ -390,6 +390,6 @@ class MyChannel(BaseChannel):
 
 **~3,000 linhas · 35 arquivos · 7 dependências · 0 containers Docker**
 
-[Ver análise completa de frameworks →](https://linnoff88-dev.github.io/arckhe-antidotex/antidote/)
+[Ver análise completa de frameworks →](https://linnoff88-dev.github.io/arckhe-antidotex/)
 
 </div>
